@@ -1,0 +1,16 @@
+# Portafolio Web — Wilson Faz (Proyecto 1 - RA2)
+
+Carpeta lista con los archivos del portafolio para subir a GitHub y publicar en **GitHub Pages** sin usar comandos.
+
+## Archivos incluidos
+- `index.html` — Estructura semántica HTML5, SEO, accesibilidad y secciones del portafolio.
+- `style.css` — Estilos, diseño responsive, modo claro/oscuro persistente y temas de acento.
+- `script.js` — Interactividad: modo oscuro con `localStorage` y `prefers-color-scheme`, filtros de proyectos, modal de demos, vista previa de foto y formulario de contacto.
+
+## Pasos rápidos para personalizar y publicar en GitHub Pages
+1. En `index.html`, reemplaza `TU_USUARIO_GITHUB` y `TU_PERFIL_LINKEDIN` por tus enlaces reales, y si lo deseas cambia el `src` de `profileImagePreview` por tu enlace directo de **Postimages** (o usa el botón **Cambiar Foto**).
+2. Crea un repositorio **Público** en GitHub (por ejemplo: `portafolio-wilson-faz`).
+3. Sube `index.html`, `style.css` y `script.js` directamente a la raíz del repositorio mediante **Add file > Upload files** (arrastrando y soltando).
+4. Ve a **Settings > Pages**, en **Branch** selecciona `main` y carpeta `/ (root)`, y guarda.
+5. Espera 1–3 minutos y abre `https://<tu-usuario>.github.io/<nombre-del-repo>/`.
+6. Inserta en tu PDF `WILSON_FAZ_00_DOCUMENTACIÓN_PROYECTO1_RA2.pdf` las URLs reales y las capturas de pantalla del proceso.

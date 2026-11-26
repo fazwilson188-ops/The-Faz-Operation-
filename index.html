@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Wilson Faz, Estudiante de Informática del Politécnico Profesor Víctor Pascual Agüero.">
+    <meta name="keywords" content="Wilson Faz, Informática, Desarrollo de Software, Bases de Datos, Portafolio">
+    <meta name="author" content="Wilson Faz">
+    <title>Wilson Faz | GX Portfolio</title>
+    <script>try{var m=localStorage.getItem("gx-mode")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-bs-theme",m)}catch(e){}</script>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Font Awesome 6.5.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Estilos GX (claro y oscuro) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-gx-theme="crimson">
+
+    <!-- Barra Lateral Fija a la Izquierda -->
+    <aside class="gx-sidebar" aria-label="Barra lateral de navegación">
+        <div class="gx-sidebar-top d-flex flex-column align-items-center gap-2">
+            <button class="gx-logo-btn border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#gxLeftDrawer" aria-controls="gxLeftDrawer" title="Abrir Menú Desplegable">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <nav class="gx-sidebar-nav">
+            <a href="#inicio" class="gx-side-link active" title="Inicio">
+                <i class="fas fa-house"></i>
+                <span class="gx-tooltip">Inicio</span>
+            </a>
+            <a href="#sobre-mi" class="gx-side-link" title="Perfil">
+                <i class="fas fa-user-astronaut"></i>
+                <span class="gx-tooltip">Perfil</span>
+            </a>
+            <a href="#proyectos" class="gx-side-link" title="Proyectos">
+                <i class="fas fa-microchip"></i>
+                <span class="gx-tooltip">Proyectos</span>
+            </a>
+            <a href="#competencias" class="gx-side-link" title="Competencias">
+                <i class="fas fa-layer-group"></i>
+                <span class="gx-tooltip">Competencias</span>
+            </a>
+            <a href="#contacto" class="gx-side-link" title="Contacto">
+                <i class="fas fa-satellite-dish"></i>
+                <span class="gx-tooltip">Contacto</span>
+            </a>
+        </nav>
+
+        <!-- Selector de Acento Neón GX -->
+        <div class="gx-sidebar-bottom">
+            <button class="gx-color-dot dot-crimson active" data-theme="crimson" aria-label="Tema Rojo GX" title="GX Crimson"></button>
+            <button class="gx-color-dot dot-cyan" data-theme="cyan" aria-label="Tema Cian" title="Cyber Cyan"></button>
+            <button class="gx-color-dot dot-purple" data-theme="purple" aria-label="Tema Púrpura" title="Neon Purple"></button>
+        </div>
+    </aside>
+
+    <!-- Menú Desplegable Izquierdo (Offcanvas) -->
+    <div class="offcanvas offcanvas-start gx-offcanvas" tabindex="-1" id="gxLeftDrawer" aria-labelledby="gxLeftDrawerLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title gx-brand" id="gxLeftDrawerLabel">
+                <i class="fas fa-terminal gx-accent me-2"></i>WILSON<span class="gx-accent">_FAZ</span>
+            </h5>
+            <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column gap-2">
+            <a href="#inicio" class="gx-drawer-link"><i class="fas fa-house me-2"></i> Inicio</a>
+            <a href="#sobre-mi" class="gx-drawer-link"><i class="fas fa-user-astronaut me-2"></i> Perfil Académico</a>
+            
+            <div class="gx-drawer-collapse">
+                <button class="gx-drawer-link w-100 text-start d-flex justify-content-between align-items-center" type="button" data-bs-toggle="collapse" data-bs-target="#drawerSpecCollapse" aria-expanded="true">
+                    <span><i class="fas fa-folder-tree me-2"></i> Especialidades</span>
+                    <i class="fas fa-chevron-down small"></i>
+                </button>
+                <div class="collapse show ps-3 mt-1" id="drawerSpecCollapse">
+                    <a href="#proyectos" class="gx-drawer-sublink" data-filter="software"><i class="fas fa-code me-2"></i>Diseño de Software</a>
+                    <a href="#proyectos" class="gx-drawer-sublink" data-filter="database"><i class="fas fa-database me-2"></i>Bases de Datos</a>
+                    <a href="#proyectos" class="gx-drawer-sublink" data-filter="office"><i class="fas fa-file-excel me-2"></i>Programa de Office</a>
+                    <a href="#proyectos" class="gx-drawer-sublink" data-filter="all"><i class="fas fa-border-all me-2"></i>Ver Todos</a>
+                </div>
+            </div>
+
+            <a href="#competencias" class="gx-drawer-link"><i class="fas fa-layer-group me-2"></i> Stack Técnico</a>
+            <a href="#contacto" class="gx-drawer-link"><i class="fas fa-satellite-dish me-2"></i> Contacto</a>
+
+            <div class="mt-auto pt-4 border-top small text-muted">
+                Politécnico Profesor Víctor Pascual Agüero
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenedor Principal -->
+    <div class="gx-main-wrapper">
+
+        <!-- Barra Superior -->
+        <header class="gx-topbar sticky-top">
+            <div class="container-fluid px-3 px-md-4 d-flex align-items-center justify-content-between h-100">
+                <div class="d-flex align-items-center gap-2">
+                    <a href="#inicio" class="gx-brand text-decoration-none">
+                        WILSON<span class="gx-accent">_FAZ</span>
+                    </a>
+                </div>
+
+                <div class="d-flex align-items-center gap-3 gap-md-4">
+                    <a href="#inicio" class="gx-top-link d-none d-md-inline">Inicio</a>
+                    <a href="#sobre-mi" class="gx-top-link d-none d-md-inline">Perfil</a>
+
+                    <!-- Menú Desplegable Principal -->
+                    <div class="dropdown gx-dropdown">
+                        <button class="btn gx-dropdown-toggle dropdown-toggle" type="button" id="gxNavDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-folder-tree me-2 gx-accent"></i>Especialidades
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end gx-dropdown-menu" aria-labelledby="gxNavDropdown">
+                            <li><a class="dropdown-item gx-dropdown-item" href="#proyectos" data-filter="software"><i class="fas fa-code me-2"></i> Diseño de Software</a></li>
+                            <li><a class="dropdown-item gx-dropdown-item" href="#proyectos" data-filter="database"><i class="fas fa-database me-2"></i> Bases de Datos SQL</a></li>
+                            <li><a class="dropdown-item gx-dropdown-item" href="#proyectos" data-filter="office"><i class="fas fa-file-excel me-2"></i> Automatización Office</a></li>
+                            <li><hr class="dropdown-divider gx-divider"></li>
+                            <li><a class="dropdown-item gx-dropdown-item" href="#proyectos" data-filter="all"><i class="fas fa-border-all me-2"></i> Ver Todos los Proyectos</a></li>
+                        </ul>
+                    </div>
+
+                    <button id="themeToggle" class="gx-theme-btn" type="button" aria-label="Cambiar a modo oscuro"><i class="fas fa-moon"></i><span>Oscuro</span></button>
+                    <a href="#contacto" class="btn gx-btn-primary btn-sm px-3 py-2 d-none d-sm-inline-block">Conectar</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Sección Hero -->
+            <section id="inicio" class="gx-hero d-flex align-items-center">
+                <div class="gx-grid-bg" aria-hidden="true"></div>
+                <div class="container position-relative z-2 py-5">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-7">
+                            <div class="gx-status-pill mb-3">
+                                <span class="gx-pulse-dot"></span>
+                                <span>ESTUDIANTE DE INFORMÁTICA // COHORTE #13</span>
+                            </div>
+                            <h1 class="display-3 fw-bold mb-3 gx-title">
+                                WILSON <span class="gx-accent">FAZ</span>
+                            </h1>
+                            <p class="lead mb-4">
+                                Formándome en el <strong class="text-body">Politécnico Profesor Víctor Pascual Agüero</strong>. Especializado en arquitectura de bases de datos, diseño de software funcional y optimización de procesos con Office.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#proyectos" class="btn gx-btn-primary px-4 py-3">
+                                    <i class="fas fa-rocket me-2"></i> Explorar Proyectos
+                                </a>
+                                <a href="#contacto" class="btn gx-btn-outline px-4 py-3">
+                                    <i class="fas fa-terminal me-2"></i> Iniciar Contacto
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Foto de perfil con URL de Facebook y cargador integrado -->
+                        <div class="col-lg-5 text-center">
+                            <div class="gx-avatar-box mx-auto">
+                                <div class="gx-avatar-corner top-left"></div>
+                                <div class="gx-avatar-corner bottom-right"></div>
+                                
+                                <img 
+                                    id="profileImagePreview"
+                                    src="https://scontent.xx.fbcdn.net/v/t39.30808-6/793868509_122099655075467506_3411894936567714904_n.jpg?stp=dst-jpg_tt6&cstp=mx944x1122&ctp=s944x1122&_nc_cat=101&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=MeSknXAYTmoQ7kNvwHFIEXv&_nc_oc=Adoft2bUxegRS3HHn9mBU89GoSkjsVN31l5NUeI5ssMki78w9NPj-0TSpSqAl9L8wII&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=bbDC6AECgF3F_upSi4MXjA&_nc_ss=792a8&oh=00_AQTPOQBwdMdNCgg_41Q7p8RHrjm3M-XG3bHJ3Ju8IyVFYw&oe=6AFCD25B" 
+                                    alt="Wilson Faz" 
+                                    class="gx-avatar-img img-fluid">
+                                
+                                <div class="gx-avatar-hud d-flex justify-content-between align-items-center">
+                                    <span>WILSON FAZ // DEV</span>
+                                    <label for="uploadPhotoInput" class="gx-photo-upload-btn" title="Subir otra foto localmente">
+                                        <i class="fas fa-camera me-1"></i> Cambiar Foto
+                                    </label>
+                                    <input type="file" id="uploadPhotoInput" accept="image/*" class="d-none">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección Perfil Académico -->
+            <section id="sobre-mi" class="gx-section gx-section-alt">
+                <div class="container">
+                    <div class="gx-section-header mb-5">
+                        <span class="gx-kicker">01 // IDENTIDAD</span>
+                        <h2 class="h1 fw-bold">Perfil Académico & Enfoque</h2>
+                    </div>
+
+                    <div class="row g-4 align-items-stretch">
+                        <div class="col-lg-6">
+                            <div class="gx-panel h-100 p-4 p-md-5">
+                                <h3 class="h4 mb-3"><i class="fas fa-graduation-cap gx-accent me-2"></i>Formación Técnica</h3>
+                                <p class="mb-4">
+                                    Estudiante activo en el <strong class="text-body">Politécnico Profesor Víctor Pascual Agüero</strong>. Mi enfoque combina programación estructurada, diseño de bases de datos relacionales y herramientas ofimáticas avanzadas.
+                                </p>
+                                <div class="gx-terminal-box p-3">
+                                    <code class="d-block small">
+                                        <span class="gx-accent">$</span> status --student "Wilson Faz"<br>
+                                        <span class="text-muted">&gt; Centro: Politécnico Prof. Víctor Pascual Agüero</span><br>
+                                        <span class="text-muted">&gt; Áreas: Software, SQL & Office</span><br>
+                                        <span class="text-success">&gt; Estado: Disponible para proyectos [OK]</span>
+                                    </code>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row g-4 h-100">
+                                <div class="col-sm-6">
+                                    <div class="gx-stat-card h-100 p-4 d-flex flex-column justify-content-center">
+                                        <div class="gx-stat-num gx-accent">C# / .NET</div>
+                                        <div class="fw-semibold mt-1">Desarrollo Desktop</div>
+                                        <p class="small text-muted mb-0 mt-2">Aplicaciones modulares orientadas a objetos con interfaces limpias.</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="gx-stat-card h-100 p-4 d-flex flex-column justify-content-center">
+                                        <div class="gx-stat-num gx-accent">SQL</div>
+                                        <div class="fw-semibold mt-1">Bases Relacionales</div>
+                                        <p class="small text-muted mb-0 mt-2">Modelado entidad-relación, normalización y consultas optimizadas.</p>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="gx-stat-card p-4 d-flex align-items-center gap-4">
+                                        <div class="gx-icon-square">
+                                            <i class="fas fa-shield-halved"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="h6 fw-bold mb-1">Código Limpio & Estructurado</h4>
+                                            <p class="small text-muted mb-0">Prioridad en arquitectura escalable, validación de registros y facilidad de uso.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección Proyectos Académicos -->
+            <section id="proyectos" class="gx-section">
+                <div class="container">
+                    <div class="d-flex flex-wrap justify-content-between align-items-end mb-5 gap-3">
+                        <div class="gx-section-header mb-0">
+                            <span class="gx-kicker">02 // PORTAFOLIO</span>
+                            <h2 class="h1 fw-bold mb-0">Proyectos Académicos</h2>
+                        </div>
+                        
+                        <div class="btn-group gx-filter-group" role="group" aria-label="Filtrar proyectos">
+                            <button type="button" class="btn gx-filter-btn active" data-filter="all">Todos</button>
+                            <button type="button" class="btn gx-filter-btn" data-filter="software">Software</button>
+                            <button type="button" class="btn gx-filter-btn" data-filter="database">Bases de Datos</button>
+                            <button type="button" class="btn gx-filter-btn" data-filter="office">Office</button>
+                        </div>
+                    </div>
+
+                    <div class="row g-4" id="projectsGrid">
+                        <!-- Proyecto 1 -->
+                        <div class="col-md-4 project-item" data-category="software">
+                            <article class="gx-card h-100 d-flex flex-column">
+                                <div class="gx-card-img">
+                                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Sistema de Gestión Estudiantil">
+                                    <span class="gx-card-badge">SOFTWARE</span>
+                                </div>
+                                <div class="p-4 d-flex flex-column flex-grow-1">
+                                    <h3 class="h5 fw-bold mb-2">Sistema de Gestión Estudiantil</h3>
+                                    <p class="small text-muted mb-4 flex-grow-1">
+                                        Plataforma de escritorio desarrollada en C# y .NET para el registro de asistencias, control de calificaciones y generación de reportes académicos.
+                                    </p>
+                                    <div class="gx-tags mb-3">
+                                        <span>C#</span>
+                                        <span>Windows Forms</span>
+                                        <span>SQLite</span>
+                                    </div>
+                                    <button type="button" class="btn gx-btn-outline btn-sm w-100 interactive-demo-btn" data-project="Sistema de Gestión Estudiantil">Ver Demo / Simular</button>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Proyecto 2 -->
+                        <div class="col-md-4 project-item" data-category="database">
+                            <article class="gx-card h-100 d-flex flex-column">
+                                <div class="gx-card-img">
+                                    <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?q=80&w=800&auto=format&fit=crop" alt="Motor Relacional de Inventario">
+                                    <span class="gx-card-badge">BASE DE DATOS</span>
+                                </div>
+                                <div class="p-4 d-flex flex-column flex-grow-1">
+                                    <h3 class="h5 fw-bold mb-2">Motor Relacional de Inventario</h3>
+                                    <p class="small text-muted mb-4 flex-grow-1">
+                                        Base de datos normalizada en MySQL Workbench diseñada para auditar equipos de cómputo, préstamos de laboratorio y mantenimiento preventivo.
+                                    </p>
+                                    <div class="gx-tags mb-3">
+                                        <span>MySQL</span>
+                                        <span>SQL Queries</span>
+                                        <span>Diagrama ER</span>
+                                    </div>
+                                    <button type="button" class="btn gx-btn-outline btn-sm w-100 interactive-demo-btn" data-project="Motor Relacional de Inventario">Ver Esquema SQL</button>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Proyecto 3 -->
+                        <div class="col-md-4 project-item" data-category="office">
+                            <article class="gx-card h-100 d-flex flex-column">
+                                <div class="gx-card-img">
+                                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Dashboard Financiero y KPIs">
+                                    <span class="gx-card-badge">AUTOMATIZACIÓN</span>
+                                </div>
+                                <div class="p-4 d-flex flex-column flex-grow-1">
+                                    <h3 class="h5 fw-bold mb-2">Dashboard Financiero & KPIs</h3>
+                                    <p class="small text-muted mb-4 flex-grow-1">
+                                        Sistema automatizado en Excel con tablas dinámicas, validación de datos y macros para proyectar métricas en proyectos escolares.
+                                    </p>
+                                    <div class="gx-tags mb-3">
+                                        <span>Excel Avanzado</span>
+                                        <span>Macros</span>
+                                        <span>KPIs</span>
+                                    </div>
+                                    <button type="button" class="btn gx-btn-outline btn-sm w-100 interactive-demo-btn" data-project="Dashboard Financiero & KPIs">Ver Plantilla Excel</button>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección Competencias Técnicas Interactivas -->
+            <section id="competencias" class="gx-section gx-section-alt">
+                <div class="container">
+                    <div class="gx-section-header mb-5">
+                        <span class="gx-kicker">03 // HABILIDADES</span>
+                        <h2 class="h1 fw-bold">Competencias & Herramientas</h2>
+                    </div>
+
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="gx-panel p-4 h-100 skill-box" data-skill="software">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <div class="gx-icon-square"><i class="fas fa-laptop-code"></i></div>
+                                    <span class="gx-accent fw-bold small">85%</span>
+                                </div>
+                                <h3 class="h5 fw-bold">Diseño de Software</h3>
+                                <p class="small text-muted mb-3">Programación orientada a objetos (C#), estructuras de control, interfaces gráficas y lógica algorítmica.</p>
+                                <div class="progress gx-progress mb-3">
+                                    <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <span class="badge bg-body-secondary text-body border skill-action-badge">Haz clic para ver proyectos vinculados</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="gx-panel p-4 h-100 skill-box" data-skill="database">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <div class="gx-icon-square"><i class="fas fa-database"></i></div>
+                                    <span class="gx-accent fw-bold small">90%</span>
+                                </div>
+                                <h3 class="h5 fw-bold">Bases de Datos</h3>
+                                <p class="small text-muted mb-3">MySQL Workbench, SQLite, diseño relacional (1FN-3FN), consultas JOIN y administración de registros.</p>
+                                <div class="progress gx-progress mb-3">
+                                    <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <span class="badge bg-body-secondary text-body border skill-action-badge">Haz clic para ver proyectos vinculados</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="gx-panel p-4 h-100 skill-box" data-skill="office">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <div class="gx-icon-square"><i class="fas fa-file-excel"></i></div>
+                                    <span class="gx-accent fw-bold small">95%</span>
+                                </div>
+                                <h3 class="h5 fw-bold">Programa de Office</h3>
+                                <p class="small text-muted mb-3">Excel avanzado (funciones lógicas, tablas dinámicas, gráficos), documentación técnica en Word y presentaciones.</p>
+                                <div class="progress gx-progress mb-3">
+                                    <div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <span class="badge bg-body-secondary text-body border skill-action-badge">Haz clic para ver proyectos vinculados</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección Contacto -->
+            <section id="contacto" class="gx-section">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="gx-panel p-4 p-md-5">
+                                <div class="gx-section-header mb-4">
+                                    <span class="gx-kicker">04 // TRANSMISIÓN</span>
+                                    <h2 class="h2 fw-bold">Enviar Mensaje Directo</h2>
+                                    <p class="text-muted mb-0">¿Tienes una consulta sobre mis proyectos o deseas colaborar? Completa el formulario y te responderé.</p>
+                                </div>
+
+                                <div id="formAlert" class="gx-alert d-none mb-4" role="alert">
+                                    <i class="fas fa-circle-check me-2"></i>
+                                    <span>Mensaje transmitido correctamente. ¡Gracias por comunicarte con Wilson Faz!</span>
+                                </div>
+
+                                <form id="contactForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="name" class="form-label small fw-semibold">NOMBRE COMPLETO</label>
+                                            <input type="text" class="form-control gx-input" id="name" placeholder="Ej. Carlos Méndez" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label small fw-semibold">CORREO ELECTRÓNICO</label>
+                                            <input type="email" class="form-control gx-input" id="email" placeholder="correo@dominio.com" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="subject" class="form-label small fw-semibold">ÁREA DE INTERÉS</label>
+                                            <select class="form-select gx-input" id="subject">
+                                                <option value="software">Desarrollo de Software</option>
+                                                <option value="database">Bases de Datos / SQL</option>
+                                                <option value="office">Programa de Office</option>
+                                                <option value="other">Consulta General</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="message" class="form-label small fw-semibold">MENSAJE</label>
+                                            <textarea class="form-control gx-input" id="message" rows="4" placeholder="Escribe los detalles de tu mensaje..." required></textarea>
+                                        </div>
+                                        <div class="col-12 mt-4">
+                                            <button type="submit" class="btn gx-btn-primary w-100 py-3 fw-bold">
+                                                <i class="fas fa-paper-plane me-2"></i> TRANSMITIR MENSAJE
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+
+                                <div class="d-flex justify-content-center gap-3 mt-4 pt-4 border-top">
+                                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="gx-social-btn" aria-label="GitHub">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="gx-social-btn" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="gx-footer py-4 text-center">
+            <div class="container">
+                <p class="small text-muted mb-0">
+                    &copy; 2026 <strong class="text-body">WILSON FAZ</strong> // Politécnico Profesor Víctor Pascual Agüero. Todos los derechos reservados.
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal Interactivo Lógico para Funcionalidad de Botones y Proyectos -->
+    <div class="modal fade" id="gxLogicModal" tabindex="-1" aria-labelledby="gxLogicModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content gx-modal-content">
+                <div class="modal-header border-bottom">
+                    <h5 class="modal-title fw-bold" id="gxLogicModalLabel"><i class="fas fa-terminal gx-accent me-2"></i>Centro de Control Lógico</h5>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body" id="gxModalBodyContent">
+                    <!-- Contenido dinámico inyectado por JS -->
+                </div>
+                <div class="modal-footer border-top">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="#contacto" class="btn gx-btn-primary btn-sm" data-bs-dismiss="modal">Contactar por este proyecto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
